@@ -1,16 +1,15 @@
-## Simetría Arquetípica.
-
-<!--
-**HDanielZuniga/HDanielZuniga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><img src="hello.svg" alt="Hi, I'm Daniel"></p>
+<p>I'm a Systems Engineering student based in <strong>Cali, Colombia</strong>. I enjoy building web apps and figuring out how everything fits together, from the first click to the data saved behind it.</p>
+<p>My other focus is <strong>Python automation and AI</strong>. I build tools that read what's on a screen and use that information to decide what to do next.</p>
+<p><img width="100%" src="events.svg" alt="Event Manager · Vue 3, Node.js and PostgreSQL"></p>
+<p>I built this app for my web programming course. Users can sign in, create events and change the date or venue when plans shift. I connected the Vue interface to the server so each user can manage their own events.</p>
+<h3>Programming Languages · Python</h3>
+<p>I explored object-oriented programming by modeling a library where printed books, e-books and audiobooks share a lending system. I also applied SOLID principles to tuition discounts and used the Builder pattern to assemble orders step by step.</p>
+<p>For a wetlands dataset, I used functional programming to calculate total area and average biodiversity. I compared loading all records at once with processing them one at a time.</p>
+<h3>Applied Python and AI</h3>
+<table><tr><td width="50%" valign="top"><strong>Custom software · Private project</strong><br><br>I built a Python tool that runs tasks in parallel across multiple devices. It recognizes controls, reads on-screen text and checks the result of each action before moving on.<br><br><code>Python</code> <code>OpenCV</code> <code>Tesseract OCR</code></td><td width="50%" valign="top"><strong>AI Security Auditor</strong><br><br>I explore how a local AI model can interpret screenshots during software tests in an isolated environment.<br><br><code>Python</code> <code>Ollama</code> <code>OpenCV</code></td></tr></table>
+<h3>Tools I use</h3>
+<p><img src="https://img.shields.io/badge/Vue.js-28775E?logo=vuedotjs&amp;logoColor=white&amp;style=flat" alt="Vue.js"> <img src="https://img.shields.io/badge/JavaScript-665313?logo=javascript&amp;logoColor=white&amp;style=flat" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-356537?logo=nodedotjs&amp;logoColor=white&amp;style=flat" alt="Node.js"> <img src="https://img.shields.io/badge/Express-364153?logo=express&amp;logoColor=white&amp;style=flat" alt="Express"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white&amp;style=flat" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Sequelize-30588D?logo=sequelize&amp;logoColor=white&amp;style=flat" alt="Sequelize"> <img src="https://img.shields.io/badge/Git-D4492C?logo=git&amp;logoColor=white&amp;style=flat" alt="Git"><br><img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white&amp;style=flat" alt="Python"> <img src="https://img.shields.io/badge/Flask-26354A?logo=flask&amp;logoColor=white&amp;style=flat" alt="Flask"> <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&amp;logoColor=white&amp;style=flat" alt="pandas"> <img src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&amp;logoColor=white&amp;style=flat" alt="Plotly"> <img src="https://img.shields.io/badge/OpenCV-5351AD?logo=opencv&amp;logoColor=white&amp;style=flat" alt="OpenCV"> <img src="https://img.shields.io/badge/Ollama-30363D?logo=ollama&amp;logoColor=white&amp;style=flat" alt="Ollama"></p>
+<h3>GitHub activity</h3>
+<p><img width="100%" alt="GitHub contributions over the past year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HDanielZuniga&amp;theme=tokyonight"></p>
+<details><summary>Languages by repository</summary><p><img width="340" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HDanielZuniga&amp;theme=tokyonight"></p></details>
